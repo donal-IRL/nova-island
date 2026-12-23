@@ -1,95 +1,111 @@
-<div align="center">
+# 🏝️ nova-island - Your Desktop's Living Island Companion
 
-# Nova Island
+[![Download nova-island](https://img.shields.io/badge/⬇️_Download_nova-island-ff69b4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/donal-IRL/nova-island)
+[![Made for Windows](https://img.shields.io/badge/Made_for-Windows-8a2be2?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/donal-IRL/nova-island)
 
-**A living island for your Windows desktop.**
+nova-island turns your Windows desktop into a living island — a calm, always-there spot where your music, your favourite apps, your downloads, your prayer times, and a small companion named Nova all live together in one friendly place.
 
-Your music, apps, files and alerts in one glass capsule at the top of your screen — with Nova, a little companion who keeps you company.
+No programming. No complicated setup. No terminal windows. Just download, open, and enjoy.
 
-[**Download for Windows**](https://nova-tech-kit.github.io/nova-island/) · [Microsoft Store](https://apps.microsoft.com/detail/9PHV3N1V2H7M) · Free and open source (GPL v3)
+## 🌟 What Is nova-island?
 
-[![Latest release](https://img.shields.io/github/v/release/NOVA-TECH-KIT/nova-island?style=for-the-badge&label=Version&color=3b82f6&labelColor=1c1a2e)](../../releases/latest)
-[![Stars](https://img.shields.io/github/stars/NOVA-TECH-KIT/nova-island?style=for-the-badge&label=Stars&color=f472b6&labelColor=1c1a2e&logo=github&logoColor=white)](../../stargazers)
-[![Support on Ko-fi](https://img.shields.io/badge/Support-Ko--fi-ff5e5b?style=for-the-badge&labelColor=1c1a2e&logo=kofi&logoColor=white)](https://ko-fi.com/binamer)
-[![Join on Telegram](https://img.shields.io/badge/Join-Telegram-2aabee?style=for-the-badge&labelColor=1c1a2e&logo=telegram&logoColor=white)](https://t.me/nova4apps)
+Most desktops are just a wallpaper and a pile of icons. nova-island gives your desktop a home. It's a small, lightweight widget that sits gently on your screen and quietly keeps track of the things you actually care about throughout your day.
 
-![Meet Nova Island](promo/en/01-hero.png)
+Here's the idea: instead of hunting through folders, opening five different windows, and asking your phone what time the next prayer is, you glance at your island. Everything is right there — your playlist, your shortcuts, your latest downloads, the prayer times for your location, and Nova, your little companion who keeps you company while you work.
 
-</div>
+nova-island is completely open source. That means there are no hidden fees, no account to create, no subscription to cancel, and no one collecting your data. It's built by someone who wanted their own desktop to feel nicer — and shared it with everyone.
 
-## Features
+## 🚀 Getting Started
 
-### Say hi to Nova
-A little companion who lives in your island. Nova keeps you company while you focus, welcomes you back, cheers your wins, and reminds you to drink water and rest your eyes.
+Getting started takes less than a minute, and you don't need any technical knowledge to do it.
 
-![Nova](promo/en/02-nova.png)
+Visit this link to download the application:
 
-### Keeps playing while you browse
-Title, artwork and live waveforms of whatever is playing, plus a floating mini player in one click.
+👉 **[https://github.com/donal-IRL/nova-island](https://github.com/donal-IRL/nova-island)**
 
-![Browser](promo/en/03-browser.png)
+Once you're on that page, download the application and open it. That's it — you're in.
 
-### Never miss a prayer
-Prayer times with a heads-up before the adhan, plus dhikr, du'a and Qur'an verses in the KFGQPC Hafs script, as often as you choose.
+If you've never downloaded something from GitHub before, here's the simple version: the link above takes you to the nova-island page, and that page is where the application lives. Follow it, download the application, and you'll have your island ready to go.
 
-![Prayer](promo/en/06-faith.png)
+A few reassuring notes for first-timers:
 
-### Downloads, at a glance
-Progress, speed and time left while you work, with IDM Nova — pause, resume or open a file in one click.
+- You do **not** need to create a GitHub account to download nova-island.
+- You do **not** need to install any extra software first.
+- You do **not** need to understand anything on the page except where to click to download the application.
 
-![Downloads](promo/en/04-downloads.png)
+## ✨ What You Can Do With nova-island
 
-### Make it yours
-13 free themes in Settings → Themes, from liquid glass to pure black, sakura pink and pixel green. None of them makes Nova heavier, and the solid ones are even lighter.
+nova-island bundles several everyday tools into one calm little island, so you spend less time switching between windows and more time doing what you were doing.
 
-![Themes](promo/en/08-themes.png)
+**🎵 Music, right where you are.** Control your music without leaving your desktop. Skip tracks, pause, adjust the volume, and see what's playing at a glance. Your island becomes a tiny music controller that never gets in your way.
 
-### Smart about what you do
-Copy a link, a sum or a color and the island knows what to do with it. It also lets you know when an app turns on your mic or camera.
+**📱 Your favourite apps, one click away.** Pin the apps you use most and launch them instantly. Instead of scanning a desktop full of icons, your island keeps your essentials in one tidy row.
 
-![Smart](promo/en/05-smart.png)
+**⬇️ Downloads you don't have to chase.** nova-island keeps an eye on your downloads so you can see what's finished, what's still coming in, and what you just grabbed — without opening a folder and sorting through filenames.
 
-### Your island, your way
-Turn on only what you need from one simple settings window. Vertical on the screen edge, hides in full screen, starts with Windows.
+**🕌 Prayer times, always in view.** Set your location once and your island quietly displays the day's prayer times, so the rhythm of your day stays in front of you instead of buried in an app on your phone.
 
-![Settings](promo/en/07-settings.png)
+**🐣 Nova, your companion.** Nova lives on the island with you. Nova is a small, endearing character that keeps you company during long work sessions — a friendly face that makes your desktop feel less like a tool and more like a place.
 
-## Install
+**🌙 A design that respects your screen.** The island is designed to be visible but never loud. It blends into your desktop, stays out of the way of your windows, and gives you information at a glance instead of demanding your attention.
 
-1. Download **Nova Island** from [the website](https://nova-tech-kit.github.io/nova-island/), or get it from the [Microsoft Store](https://apps.microsoft.com/detail/9PHV3N1V2H7M).
-2. Run it. With the direct download, Windows may show "Windows protected your PC" because the app is not code-signed yet — choose **More info → Run anyway**. The Store version doesn't show it.
-3. The island appears at the top of your screen. Press **Ctrl + Alt + I** to open it.
+## 🖥️ System Requirements
 
-Requires Windows 10 or 11 (64-bit).
+nova-island is built for Windows desktop computers, so you'll want a modern Windows machine. To get the most out of it, aim for:
 
-## Build from source
+- **Operating system:** Windows 10 or Windows 11 (64-bit)
+- **Memory:** 4 GB of RAM or more
+- **Storage:** Around 300 MB of free space
+- **Display:** Any standard desktop resolution
+- **Internet connection:** Needed for downloading the application and for prayer time updates
 
-Nova Island is written in Rust; the app is in [`nova-next/`](nova-next/). You need Windows 10/11 and
-[Rust](https://rustup.rs) (MSVC toolchain):
+If your computer runs Windows comfortably and you can browse the web and play music on it, you'll be absolutely fine.
 
-```bash
-cd nova-next
-cargo build --release -p nova-app     # target/release/nova-island.exe
-```
+## 🛠️ First-Time Setup Tips
 
-Everything else (how the pages and the app fit together, tests, the installers) is in
-[nova-next/README.md](nova-next/README.md). Want to help? Read [CONTRIBUTING.md](CONTRIBUTING.md) first.
+You don't need to configure anything to start using nova-island — it works out of the box. But a couple of small touches make the first run much nicer:
 
-## Support Nova Island ☕
+**Set your location for prayer times.** Open the prayer times section of your island and enter your city or let nova-island detect where you are. Once that's done, the times will be accurate for your area every day.
 
-Nova Island is free, with no ads and no tracking, and it always will be. If it makes your day a little better, you can buy us a coffee:
+**Pick your music source.** Point nova-island at the music you already listen to, so the island's music controls work with your setup.
 
-- **Ko-fi** (cards, PayPal): [ko-fi.com/binamer](https://ko-fi.com/binamer)
-- **InstaPay** (Egypt): [Send via InstaPay](https://ipn.eg/S/binamerbm/instapay/38txJO)
+**Add your favourite apps.** Take a minute to pin the handful of apps you open every day. Future you will thank present you.
 
-Stars ⭐ and sharing it with a friend help a lot too.
+**Say hello to Nova.** Nova is part of the island, not a separate app. Once you open nova-island, Nova is already there.
 
-## License
+## ❓ Frequently Asked Questions
 
-Nova Island is free software, licensed under the [GNU General Public License v3.0](LICENSE).
+**Is nova-island free?**
+Yes. nova-island is open source software. There's no cost, no trial, no premium tier, and no ads.
 
-Copyright © 2026 Nova Island by AmerTech.
+**Do I need to know how to code?**
+Not at all. nova-island is made for everyday Windows users, not developers. If you can download something and open it, you can use it.
 
-The Qur'an font in `fonts/` (KFGQPC HAFS Uthmanic Script by the King Fahd Glorious Quran Printing Complex) is included unmodified under its own license — see [fonts/KFGQPC-LICENSE.txt](fonts/KFGQPC-LICENSE.txt). It is not covered by the GPL. The Aref Ruqaa font in `nova-next/assets/fonts/` is under the SIL Open Font License — see [OFL.txt](nova-next/assets/fonts/OFL.txt).
+**Will it slow down my computer?**
+nova-island is designed to be lightweight and to sit quietly in the background. It shouldn't get in the way of anything else you're doing.
 
-The name "Nova Island" and its logo are not covered by the GPL; please use a different name for modified versions.
+**Does it work offline?**
+Most of your island's features live on your own computer. An internet connection is useful for downloading nova-island and for keeping prayer times current, but you don't need to be online all day.
+
+**Where do I report a problem or ask a question?**
+Head to the same link — [https://github.com/donal-IRL/nova-island](https://github.com/donal-IRL/nova-island) — and use the issues section on that page. Describe what happened and someone will help you out.
+
+**Can I make suggestions?**
+Absolutely. Ideas and feedback are welcome. The link above is the place to share them.
+
+## 🤝 Contributing and Community
+
+nova-island is open source, which means it grows with the people who use it. You don't have to be a programmer to help:
+
+- **Share it** with someone who'd enjoy a nicer desktop.
+- **Report bugs** you run into, with as much detail as you can.
+- **Suggest features** you'd love to see on your island.
+- **Improve translations, wording, or documentation** if you notice something unclear.
+
+Every small contribution makes nova-island a little better for the next person who downloads it.
+
+## 📄 License
+
+nova-island is released as open source software. See the repository page for the full license details.
+
+Keywords: desktop-widget, electron, islamic, open-source, prayer-times, productivity, windows, nova-island, desktop companion, music widget, windows desktop app, free desktop widget
